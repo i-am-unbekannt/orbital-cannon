@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/assets/img/logo.png" alt="OrbitalCannon" width="120">
+  <img src="https://raw.githubusercontent.com/i-am-unbekannt/orbital-cannon/refs/heads/main/img/logo.png" alt="OrbitalCannon" width="120">
 </p>
 
 <h1 align="center">OrbitalCannon</h1>
@@ -66,9 +66,9 @@ minutes via `setup.sh`.
 
 ### Sneak peeks
 <p align="center">
-  <img src="https://raw.githubusercontent.com/i-am-unbekannt/orbital-cannon/main/img/dash.PNG">
-  <img src="https://raw.githubusercontent.com/i-am-unbekannt/orbital-cannon/main/img/attack1.PNG">
-  <img src="https://raw.githubusercontent.com/i-am-unbekannt/orbital-cannon/main/img/attack2.PNG">
+  <img src="https://raw.githubusercontent.com/i-am-unbekannt/orbital-cannon/refs/heads/main/img/dash.png">
+  <img src="https://raw.githubusercontent.com/i-am-unbekannt/orbital-cannon/refs/heads/main/img/att.png">
+  <img src="https://raw.githubusercontent.com/i-am-unbekannt/orbital-cannon/refs/heads/main/img/att0.png">
 </p>
 
 ---
